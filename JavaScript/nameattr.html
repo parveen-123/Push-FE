@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Gender</title>
+</head>
+<body>
+    <p>Select gender:</p>
+    <input type="radio" name="gender" value="Male">Male
+    <input type="radio" name="gender" value="Female">Female
+    <input type="radio" name="gender" value="Others">Others
+
+    <br><br>
+    <button onclick="showgender()">Submit</button>
+    <!--<p id="result"> </p>-->
+    <h1 id="result" style="color: darkgreen; font-style: italic;"> </h1>
+
+    <script>
+        function showgender() {
+            let genders = document.getElementsByName("gender");
+            for(let i=0; i<genders.length; i++) {
+                if (genders[i].checked) {
+                    document.getElementById("result").innerText = genders[i].value
+                }
+            }
+        }
+    </script>
+</body>
+</html>

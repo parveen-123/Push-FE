@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add - Remove</title>
+    <style>
+        div {
+            height: 50px;
+            width: 50px;
+            margin: 10px;
+            padding: 0px;
+            border: 20px;
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="add()">Addbutton</button>
+    <button onclick="remove()" >Removebutton</button>
+    <br>
+
+    <script>
+        function add()  { 
+            let list = document.querySelector("body");
+            let mydiv = document.createElement("div");
+            list.appendChild("div");
+        }
+
+        function remove()  { 
+            let list = document.querySelector("body");
+            let mydiv = document.createElement("div");
+            list.removeChild("div");
+        }
+    </script>
+</body>
+</html>

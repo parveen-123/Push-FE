@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+        div{
+            background-color: aqua;
+            width: 100px;
+            border: 5px dashed purple;
+            /*border-width: 5px;
+            border-style: solid;
+            border-color: blue;*/
+            /*padding: 20px; 4 sides*/
+            /*padding-left: 20px;*/
+            padding: 10px 40px 20px; /* 10px for top &  40px for left and right padding and 20px for bottom if we give 4 values the first value is for top and second is for right third for bottom fourth for left (4 values first top from this clockwise direction)*/
+            margin-top: 10px; /*same as padding*/
+            margin-left: 20px;
+            outline: 10px dotted red;
+
+        }
+    </style>
+</head>
+<body>
+    <div>
+        Content
+    </div>
+</body>
+</html>

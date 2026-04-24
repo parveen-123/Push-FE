@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regular Expressions</title>
+</head>
+<body>
+    <!-- Validate name
+     1.only alphabets with min 2 and max 50- ^[A-Za-z]{2,50}$ 
+     2. only alahabets with min 2 and max 50 with fiest letter caps - ^[A-Z]{1}[a-z]{1,49}$
+     3.fn+ln only alphabets with min 2 and max 50 with first letter caps- ^[A-Z]{1}[a-z]{1,49[ ][A-Z]{1}[a-z]{1,49}$
+     4.fn+mn+ln ^[A-Z]{1}[a-z]{1,49}\s[A-Z]{1}[a-z]{1,49}$[ ][A-Z]{1}[a-z]{1,49}
+     5.phone number 999-678-1234 -^\d{3}-\d{3}-\d{4}$ 
+     6.phine number +91 999-678-1234 - +91[6789]{1}[0-9]{9}^-->
+    <label for="name" >Enter name</label>
+    <input type="text" id="name" pattern="^[A-Z]{1}[a-z]{1,49}\s[A-Z]{1}[a-z]{1,49}$" name="username">
+    <br><br>
+    <label for="phone">Enter Phone number</label>
+    <input type="tel" id="phone" pattern="^\d{3}-\d{3}-\d{4}$" name="phone">
+    <br><br>
+    <!-- Basic password ^.{8,}$ 
+     password -^[A-Za-z\d@$!%*&#].{8,}
+     ^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,}$
+     ^(?=.*[a-z])(?=.*[A-Z])(?=.*\d) (?=.*[@$!%*?&#]) [A-Za-z\d@$!%*?&#]{12,}$
+     Minimum 10 characters
+     Must contain at least 2 digits
+     Must contain at least 1 uppercase letters
+     Must contain at least 1 lower letters
+     Must contain 1 special character from !, @, #, $, %, ^, *,&-->
+    <label for="pwd">Enter password</label>
+    <input type="password" id="pwd" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d) (?=.*[@$!%*?&#]) [A-Za-z\d@$!%*?&#]{12,}$" name="password">
+    <br><br>
+    <label for="email" >Enter email</label>
+    <input type="email" id="email" pattern="^[A-Za-z0-9_%.+\-]+@[A-Za-z0-9]+\.[a-zA-Z]{2,}$" name="email">
+    <br><br>
+    <input type="reset">
+    <input type="Submit">
+</body>
+</html>

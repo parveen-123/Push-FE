@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function overloading</title>
+</head>
+<body>
+    <script>
+        function add() {
+            console.log();
+        }
+        add();
+
+        function add(a) {
+            let res = a;
+            console.log(a);
+        }
+        add(10);
+
+        function add(x, y) {
+            let res1 = x + y;
+            console.log(res1);
+        }
+        add(20, 30);
+
+
+        function add(i, j, k) {
+            let r = i + j + k;
+            console.log(r);
+        }
+        add(10, 20, 30);
+
+        //Rest operator
+        function add1(...numbers){ //...it collevts one or more parameters
+            let num = 0;
+            for(let i of numbers ) {
+                sum += i; //sum = sum + i
+            }
+            console.log(sum);
+        }
+        add1();
+        add1(10); //10
+        add1(10, 20); //30
+        add1(10, 20);
+    </script>  
+</body>
+</html>

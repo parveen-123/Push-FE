@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function hoisting</title>
+</head>
+<body>
+    <script>
+        /*console.log(b);//Anything would called and geeting output is called hoisting
+        var b = 20; //Variable hoisting (hoisting means allocation of memory)
+        console.log(a); 
+        let a = 10;//the variable declared let or const the memory is allocated in Temporal Dead Zone (Hoisteed) //let and const hoisted in TDZ*/
+        /*hello();
+        function hello() {
+            var a = 10;
+            console.log(a);//during the declaration phase the function moves up to top the function call is called Function Hoisting 
+        }
+
+        a();
+        let a = function() { // Fucntion expression, arrow function, IIFE are hoisted in js if we use let, const the functions are hoisted but in Temporal Dead Zones
+            var z = 30;
+            console.log(z);
+        }*/
+
+        console.log(a); //undefined (default value for var id undefined)
+        var a = 10;
+        console.log(a); //10
+        //console.log(b);//Error
+        let b = 20;
+        console.log(b);//20
+        function c() {
+            var z = 30;
+            console.log(z);//30
+            console.log("Hello");//Hello
+        }
+        c();
+       
+    </script>
+</body>
+</html>

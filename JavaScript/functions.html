@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+    <script>
+        //function for square of 5
+        function square() {
+            let num = 5;
+            const res = num * num;
+            console.log(`Square of ${num} is ${res}`);
+        }
+        square();
+
+        // function without input without output
+        function sum1() {
+            let a = 20;
+            let b = 30;
+            const res1 = a + b;
+            console.log("Adiition of", a , b, " is " + res1);
+        }
+        sum1();
+
+        // function with no input and with output 
+        function sum2() {
+            let c = 20; 
+            let d = 10;
+            return c + d;
+        }
+        result = sum2();
+        console.log(result);//30
+
+        //Function with input without output 
+        function sum3(a, b) { //values passed during function declaration we call it as parameters
+            console.log(a+b);
+        }
+        sum3(2,3);//values passed during function call we call it as arguments
+
+        //Function with input and with output 
+        function sum(a, b) {
+            return a + b;
+        }
+        const r = sum(50, 50);
+        console.log(r);
+
+        // Function to find largest among three numbers 
+        function largest() {
+            let x = 5;
+            let y = 3;
+            let z = 9;
+            if(x > y && x > z){
+                console.log(x);
+            }
+            else if(y > x && y > z) {
+                console.log(y);
+            }
+            else {
+                console.log(z);
+            }
+            
+        }
+        largest();
+
+        // function without input without output
+        function greet() {
+            const name = "Paruu";
+            let greeting = `Good Morning ${name}!`;
+            console.log(greeting);
+        }
+        greet();
+
+        // function without input with output
+        function greet1() {
+            const name = "Parru";
+            return `Good Morning  ${name}!`;
+        }
+        let g = greet1();
+        console.log(g);
+
+
+        // function with input without output
+        function greet2(name) {
+            console.log("Good Morning ", name,"!");
+        }
+        greet2("Parru");
+
+
+        // function with input with output
+        function greet3(name) {
+            return `Good Morning ${name}!`;
+        }
+        let greets = greet3("Parru");
+        console.log(greets);
+    </script>
+</body>
+</html>

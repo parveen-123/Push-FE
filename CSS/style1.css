@@ -1,0 +1,30 @@
+/* Universal selector -* */
+* {
+    color: blue;
+    
+}
+/* Tag/ Element/ Type selector -element name or tag name  */
+body {
+    background-color: yellow;
+}
+h1 {
+    color: red;
+}
+/* Id selector - # */
+#heading1 {
+    color: white;
+}
+/* Class selector - . */
+.odd {
+    background-color: greenyellow;
+}
+.even {
+    background-color: skyblue;
+}
+.center {
+    text-align: center;
+}
+/* Group selector - */
+a, h1 {
+    font-size: 40px;
+}

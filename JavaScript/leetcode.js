@@ -1,0 +1,1 @@
+//leetcode 42 question trap - trapped water 2pointer approach 

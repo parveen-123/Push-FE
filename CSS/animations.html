@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations in CSS</title>
+    <style>
+        body {
+            background-color: red;
+            animation-name: bgchange;
+            animation-duration: 6s;
+
+        }
+        div {
+            width: 200px;
+            height: 200px;
+            animation-name: bgchange;
+            animation-duration: 10s;
+            animation-iteration-count: 2;
+            animation-delay: 3s;
+            animation-timing-function: ease-in;
+            animation-direction: reverse;
+            animation-fill-mode: forwards;
+
+        }
+        h1 {
+            animation-name: fadeIn;
+            animation-duration: 5s;
+        }
+        @keyframes bgchange {
+            0% {background-color: yellow;}
+            20% {background-color: green;}
+            40% {background-color: aqua;}
+            60% {background-color: brown;}
+            80% {background-color: violet;}
+            100% {background-color: black;}
+           /* from {background-color: red;}
+            to {background-color: yellow;}*/
+
+        }
+        @keyframes fadeIn {
+            0% {
+                opacity: 2;
+            }
+            100% {
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Animations in CSS</h1>
+    <div>Hello</div>
+</body>
+</html>

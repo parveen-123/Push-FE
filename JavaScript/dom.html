@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    <h1 id="heading">KodNest</h1>
+    <he>Code with kodnest</he>
+    <p class="italic">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat quis voluptatibus nesciunt voluptatem distinctio culpa quas adipisci nihil nisi? Quaerat porro voluptatum eum, aliquam impedit nesciunt rem at omnis veniam.</p>
+    <p class="italic">Hello all welcome</p>
+     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat quis voluptatibus nesciunt voluptatem distinctio culpa quas adipisci nihil nisi? Quaerat porro voluptatum eum, aliquam impedit nesciunt rem at omnis veniam.</p>
+    <p>Hello all welcome</p>
+    <p id="res"></p>
+    <input type="checkbox" name="opt1" value="Male">Male
+    <input type="checkbox" name="opt2" value="Female">Female
+    <input type="checkbox" name="opt3" value="Male">Other
+    <br>
+    <br>
+    <button type="submit" onclick="changeText()">Click here</button>
+
+    <script>
+        function changeText(){
+            getElementsByTagName("h3")[0].style.colr = "blue";
+            document.getElementsById("heading").style.color = "red";
+            document.getElementsByTagName("p")[0].style.backgroundColor="yellow";
+            document.getElementsByTagName("p")[1].style.backgroundColor="green";
+            let parr = document.getElementsByTagName("p");
+            for(let i=0; i<parr.length; i++) {
+                parr[i].style.color = "red";
+                parr[i].style.backgroundColor = "yellow";
+            }
+            document.getElementsByClassName("italic")[1].innerHTML = "<i>Hello All Welcome";
+            document.querySelector("h3").innerText = "Learn with us!";
+            let arr = document.querySelector(".italic");
+            for(let i=0; i<arr.length; i++) {
+                arr[i].style.color = "red";
+                arr[i].style.fontweight = "40px";
+            }
+        }
+    </script>
+</body>
+</html>

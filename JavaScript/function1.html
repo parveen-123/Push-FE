@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function</title>
+</head>
+<body>
+    <script>
+        //Function Declaration - Named Function
+        function cube(n) {
+            let res1 = n * n * n;
+            console.log(res1);
+        }
+        cube(3);
+
+        //Function Expression 
+        const cube1 = function(num) {
+            let res = num * num * num;
+            console.log(res);
+        }
+        cube1(2);
+
+        //Arrow Function - ES6 Simplify the number of lines in code
+        //Template literals is one of the new feature added in ES6 `` &{}
+        //Rest operator is 3rd new feature added to ES6
+        const cube2 = (num) => console.log (num * num * num);
+        cube2(4);
+
+        //IIFE - Immediately Invoked Function Expression
+        (function() {
+            console.log(5 * 5* 5);
+        })();
+
+        (function(num) {
+            console.log(num * num * num);
+        })(1);
+
+        //IIFE as Arrow function
+        ((num) => console.log(5 * 5* 5))
+        (6);
+        
+        
+    </script>
+</body>
+</html>
